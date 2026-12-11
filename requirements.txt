@@ -1,0 +1,11 @@
+streamlit
+langchain
+langchain-core
+langchain-groq
+langchain-community
+pydantic
+pypdf
+python-docx
+reportlab
+sqlalchemy[asyncio]
+python-dotenv
